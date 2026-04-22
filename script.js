@@ -18,7 +18,7 @@ fetch("http://localhost:3000/taches")
       checkbox.className = "form-check-input me-2";
       checkbox.checked = task.estTerminee;
 
-      // Quand on clique → PATCH
+      // Quand on clique 
       checkbox.addEventListener("change", () => {
         fetch(`http://localhost:3000/taches/${task.id}`, {
           method: "PATCH",
@@ -93,7 +93,7 @@ document.getElementById("addBtn").addEventListener("click", () => {
       "Content-Type": "application/json"
     },
     body: JSON.stringify({
-      id: Date.now(), // id unique simple
+      id: Date.now(), 
       titre: titre,
       description: "Ajout depuis le front",
       estTerminee: false

@@ -11,14 +11,14 @@ app.use(cors());
 app.use(express.json());
 
 // -----------------------------
-// Middleware de LOG (OBLIGATOIRE)
+// Middleware de LOG 
 // -----------------------------
 app.use((req, res, next) => {
     console.log(`${req.method} ${req.url}`);
     next();
 });
 
-// Tableau de tâches (stockage en mémoire)
+// Tableau de tâches 
 const tasks = [
     {
         id: 1,
@@ -35,7 +35,7 @@ const tasks = [
 ];
 
 // -----------------------------
-// GET /taches (avec filtrage)
+// GET /taches 
 // -----------------------------
 app.get("/taches", (req, res) => {
     const { statut } = req.query;
